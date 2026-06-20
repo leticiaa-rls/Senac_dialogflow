@@ -1,0 +1,42 @@
+{
+  "id": "07e88460-b2c8-4762-8b7d-0650544a0f15",
+  "name": "Fazer_Pedido",
+  "auto": true,
+  "contexts": [
+    "sabores_pizza"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "aguardando_sabor",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Temos as seguintes opções:\n\n🍕 Calabresa\n🍕 Portuguesa\n🍕 Frango com Catupiry\n🍕 Quatro Queijos\n🍕 Marguerita\n\nQual sabor você deseja?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

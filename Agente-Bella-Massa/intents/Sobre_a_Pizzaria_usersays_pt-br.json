@@ -1,0 +1,93 @@
+[
+  {
+    "id": "a30faf42-f1c2-4cdf-a46d-87686956a263",
+    "data": [
+      {
+        "text": "Quem são vocês?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "060c5bf7-4f42-4afd-9c88-01d159cde151",
+    "data": [
+      {
+        "text": "Me fale sobre a pizzaria",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "2d1e9402-27fb-46ac-867b-01cdd811c5c5",
+    "data": [
+      {
+        "text": "Vocês vendem o quê?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "61d43acb-3716-41ea-890b-f7ad0ed37c78",
+    "data": [
+      {
+        "text": "O que vocês oferecem?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "59c5b71c-4b5e-40fc-81c7-e5faaa32ae31",
+    "data": [
+      {
+        "text": "Qual é o serviço de vocês?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "1481bf2b-853c-4835-8751-94c7eb8b679e",
+    "data": [
+      {
+        "text": "O que é a Bella Massa?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "8043767f-c1a7-4232-ad2f-6aee4d9e0ba6",
+    "data": [
+      {
+        "text": "O que vocês fazem?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "bbaa463c-3298-4d79-a666-a56e632699c0",
+    "data": [
+      {
+        "text": "O que vocês vendem?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "fed11514-0117-4663-a71b-76d0b13211be",
+    "data": [
+      {
+        "text": "Quero ver os sabores",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "2c3b83ef-59a4-46a8-8c1a-13d17b52074f",
+    "data": [
+      {
+        "text": "Me mostra o cardápio",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "4edf7de6-dfa9-492d-ba18-6c7352bc1fec",
+    "data": [
+      {
+        "text": "Quais pizzas vocês têm?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

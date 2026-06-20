@@ -1,0 +1,35 @@
+{
+  "id": "b2e7e6bb-02c9-4f86-8b3d-77e11fddd704",
+  "name": "Sobre_a_Pizzaria",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Somos a Bella Massa 🍕, uma pizzaria dedicada a oferecer pizzas de qualidade, preparadas com ingredientes frescos e muito sabor. Nosso objetivo é proporcionar uma ótima experiência aos clientes por meio de um atendimento rápido e produtos de excelência."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

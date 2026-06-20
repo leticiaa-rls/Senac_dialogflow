@@ -1,0 +1,54 @@
+[
+  {
+    "id": "60dd5ea1-8f6b-4126-b75a-394328df18c3",
+    "data": [
+      {
+        "text": "A entrega demora muito?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "d97bc684-2ca8-4246-915a-e39fd46cca0f",
+    "data": [
+      {
+        "text": "Em quanto tempo chega?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "292b9ef6-fba5-4d59-8a3d-6d156ac15cc2",
+    "data": [
+      {
+        "text": "Qual o prazo de entrega?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "d2aabdb0-659d-4f0b-b7b0-5310d08be594",
+    "data": [
+      {
+        "text": "Quanto tempo demora?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

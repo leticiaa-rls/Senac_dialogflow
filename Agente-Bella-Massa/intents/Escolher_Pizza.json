@@ -1,0 +1,57 @@
+{
+  "id": "5a257f91-fb92-4afb-8fa8-c1688c653a5d",
+  "name": "Escolher_Pizza",
+  "auto": true,
+  "contexts": [
+    "aguardando_sabor"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "aguardando_confirmacao",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "c52336bf-a349-4ceb-8ac0-e5216ccf2431",
+          "name": "sabor_pizza",
+          "required": false,
+          "dataType": "@sabor_pizza",
+          "value": "$sabor_pizza",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Você escolheu a pizza de $sabor_pizza.\n\nDeseja confirmar o pedido?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,38 @@
+{
+  "id": "40cc489c-4a55-4c6b-a127-ed6e696c6e85",
+  "name": "Pagamento_PIX",
+  "auto": true,
+  "contexts": [
+    "aguardando_pagamento"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Pagamento via PIX selecionado.\n\nChave PIX:\nbella.massa@pixpagamentos.com\n\nCódigo do pedido:\n#1234\n\nTempo estimado:\n40 minutos."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": [],
+  "endInteraction": true
+}

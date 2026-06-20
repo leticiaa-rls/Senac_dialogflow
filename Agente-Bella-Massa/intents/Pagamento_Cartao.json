@@ -1,0 +1,38 @@
+{
+  "id": "2ac75e42-9a9b-4c9f-a48e-c45dc6d11381",
+  "name": "Pagamento_Cartao",
+  "auto": true,
+  "contexts": [
+    "aguardando_pagamento"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Pagamento via cartão selecionado.\n\nCódigo do pedido:\n#1234\n\nTempo estimado:\n40 minutos."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": [],
+  "endInteraction": true
+}

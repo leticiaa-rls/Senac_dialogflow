@@ -1,0 +1,28 @@
+[
+  {
+    "id": "42a09e2d-7864-48e8-b7ee-fe1b008ebc53",
+    "data": [
+      {
+        "text": "Vou pagar com pix",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "ab4b051e-fd7e-47f2-94fd-e06794b7d1b7",
+    "data": [
+      {
+        "text": "Pix",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

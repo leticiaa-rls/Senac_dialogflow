@@ -1,0 +1,111 @@
+[
+  {
+    "id": "0a37c9d2-af14-4b60-b7ff-e405e8717515",
+    "data": [
+      {
+        "text": "Pepperoni",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "ca14625b-8ab2-48cb-b3c9-b430a04501c2",
+    "data": [
+      {
+        "text": "Quatro Queijos",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "03e7bb99-0123-4c39-9540-c40c06dca8bd",
+    "data": [
+      {
+        "text": "chocolate",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "6606343c-5a05-4593-bb64-a05cfa7d0e07",
+    "data": [
+      {
+        "text": "frango com catupiry",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "9bf217f6-185b-438b-b74d-8e1f77fe00c4",
+    "data": [
+      {
+        "text": "Quero uma ",
+        "userDefined": false
+      },
+      {
+        "text": "Marguerita",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": true
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "e9565383-12a8-45d7-9588-7bc9a090ca2a",
+    "data": [
+      {
+        "text": "Portuguesa",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "44cd1a80-56b6-4f3c-802f-17a946442395",
+    "data": [
+      {
+        "text": "Calabresa",
+        "meta": "@sabor_pizza",
+        "alias": "sabor_pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

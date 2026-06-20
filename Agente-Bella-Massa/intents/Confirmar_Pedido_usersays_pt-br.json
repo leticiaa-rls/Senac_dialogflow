@@ -1,0 +1,41 @@
+[
+  {
+    "id": "95504c16-8827-4aa0-b575-23e5435b4f65",
+    "data": [
+      {
+        "text": "Pode confirmar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "7883115f-a3b9-4da0-8a15-a414e57a8391",
+    "data": [
+      {
+        "text": "Confirmar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "49af72e3-960d-4a5d-ba3c-fcb7cd72699a",
+    "data": [
+      {
+        "text": "Sim",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

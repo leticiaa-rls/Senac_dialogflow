@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ff64680d-609c-4a7a-b16d-d55deb6906c9",
+    "data": [
+      {
+        "text": "Fim",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "94b0789e-817d-4417-b535-ca58af59f1e8",
+    "data": [
+      {
+        "text": "Encerrar atendimento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "1618abf9-a504-4f61-b114-69b4d5b1876a",
+    "data": [
+      {
+        "text": "Bom trabalho",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "3c36007d-2cd1-4448-af72-b0884e15b5c0",
+    "data": [
+      {
+        "text": "Falou",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "f86759fc-bdd2-426b-a751-24b48bcd674f",
+    "data": [
+      {
+        "text": "Até mais",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "bcd002e5-73f0-4e2e-baaf-f3a71864ac22",
+    "data": [
+      {
+        "text": "valeu",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "e3def3ad-5f3b-4dac-8c5b-b5fc072cd18d",
+    "data": [
+      {
+        "text": "obrigado",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "5df9e314-eade-4ea5-b02a-ce1f57796eca",
+    "data": [
+      {
+        "text": "até logo",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "8c38a742-d0eb-4841-bf8b-119764aa2660",
+    "data": [
+      {
+        "text": "tchau",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

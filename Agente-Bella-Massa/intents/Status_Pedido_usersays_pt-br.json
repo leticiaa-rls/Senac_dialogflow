@@ -1,0 +1,70 @@
+[
+  {
+    "id": "3c7c4056-5db4-4a85-982c-23d4bb3b747c",
+    "data": [
+      {
+        "text": "Pedido ",
+        "userDefined": false
+      },
+      {
+        "text": "1234",
+        "meta": "@sys.date-time",
+        "alias": "date-time",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "19afdd70-353e-419c-ba19-65e94aea83aa",
+    "data": [
+      {
+        "text": "Qual o status ",
+        "userDefined": false
+      },
+      {
+        "text": "do",
+        "meta": "@sys.color",
+        "alias": "color",
+        "userDefined": false
+      },
+      {
+        "text": " pedido?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "2e0988f7-8633-427d-9c1e-75dc9139cbdf",
+    "data": [
+      {
+        "text": "Quero acompanhar meu pedido",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "f153b822-76fd-41b5-882d-8276f41d4ecf",
+    "data": [
+      {
+        "text": "Onde está meu pedido?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

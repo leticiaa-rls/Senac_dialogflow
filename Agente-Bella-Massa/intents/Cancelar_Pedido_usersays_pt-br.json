@@ -1,0 +1,41 @@
+[
+  {
+    "id": "d2e121fc-4588-4cb0-b6b0-aa47c36e21c0",
+    "data": [
+      {
+        "text": "Mudei de ideia",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "e8e932d0-f731-4a83-ae0b-17f53aacfc8e",
+    "data": [
+      {
+        "text": "Cancelar",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "0e006687-446e-41d3-9cff-5b2b33cc5c3e",
+    "data": [
+      {
+        "text": "Não",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

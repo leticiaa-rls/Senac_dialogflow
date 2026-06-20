@@ -1,0 +1,42 @@
+{
+  "id": "ecee026d-21a9-48b9-942a-5b34b6d444e3",
+  "name": "Confirmar_Pedido",
+  "auto": true,
+  "contexts": [
+    "aguardando_confirmacao"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "aguardando_pagamento",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Pedido confirmado!\n\nEscolha a forma de pagamento:\n\n💳 Cartão\n💵 Dinheiro\n📱 Pix"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

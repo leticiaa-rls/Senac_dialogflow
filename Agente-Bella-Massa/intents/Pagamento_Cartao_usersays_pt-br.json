@@ -1,0 +1,41 @@
+[
+  {
+    "id": "6454345f-92b9-4614-b7b3-238d1a8fe038",
+    "data": [
+      {
+        "text": "Cartão de débito",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "fbeedf69-8412-4b7d-9a19-1afbd653fca0",
+    "data": [
+      {
+        "text": "Cartão de crédito",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "d0d7ca68-21c4-4717-9924-ab9c2c84b0b4",
+    "data": [
+      {
+        "text": "Cartão",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "5cfc225e-ffdc-41fa-bbf8-e7c5043b803f",
+  "name": "Pagamento_Dinheiro",
+  "auto": true,
+  "contexts": [
+    "aguardando_pagamento"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Pagamento em dinheiro selecionado.\n\nCódigo do pedido:\n#1234\n\nTempo estimado:\n40 minutos."
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": [],
+  "endInteraction": true
+}

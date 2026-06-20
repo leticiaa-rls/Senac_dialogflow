@@ -1,0 +1,83 @@
+[
+  {
+    "id": "f60e6e6d-1ad3-4722-9704-c5541478b38a",
+    "data": [
+      {
+        "text": "Suporte",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "5486a45f-34f4-4b4f-9eaa-1c7ae4e4d9ea",
+    "data": [
+      {
+        "text": "Humano",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "1b3f96f9-6ed0-4250-8f6e-9421c83bd447",
+    "data": [
+      {
+        "text": "Atendente",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "bc9ae3f1-b93b-4081-bdb1-8c709202c929",
+    "data": [
+      {
+        "text": "Preciso de ajuda humana",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "d03e7e62-92bd-4226-bf8c-919b9e471810",
+    "data": [
+      {
+        "text": "Quero falar com",
+        "meta": "@sys.url",
+        "alias": "url",
+        "userDefined": false
+      },
+      {
+        "text": " ",
+        "userDefined": false
+      },
+      {
+        "text": "um",
+        "meta": "@sys.number",
+        "alias": "number",
+        "userDefined": false
+      },
+      {
+        "text": " atendente",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

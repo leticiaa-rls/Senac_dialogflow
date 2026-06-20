@@ -1,0 +1,92 @@
+[
+  {
+    "id": "a5756d39-0cdf-4b06-906a-4bea222ba713",
+    "data": [
+      {
+        "text": "Adorei ",
+        "userDefined": false
+      },
+      {
+        "text": "a pizza",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "56e78525-7667-4be4-a2e2-25818938adb7",
+    "data": [
+      {
+        "text": "Perfeito",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "7ac211d1-8f91-43fa-b359-a4960b5ef966",
+    "data": [
+      {
+        "text": "Muito bom",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "46a6c5e4-8e79-4776-8ef1-409fb8abf765",
+    "data": [
+      {
+        "text": "Excelente atendimento",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "e3f07c76-9954-4bde-a8d2-c77b37558e82",
+    "data": [
+      {
+        "text": "Gostei muito",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "59de9501-3b61-4bf3-9114-39c2eec33ead",
+    "data": [
+      {
+        "text": "A pizza",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": " estava ótima",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

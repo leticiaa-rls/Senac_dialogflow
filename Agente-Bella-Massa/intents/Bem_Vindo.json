@@ -1,0 +1,39 @@
+{
+  "id": "e1e08da2-f1fd-4986-86f6-727155056c84",
+  "name": "Bem_Vindo",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.welcome",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Olá! Bem-vindo à Pizzaria Bella Massa 🍕.\n\nPosso ajudar com:\n\n• Cardápio\n• Endereço\n• Horário de funcionamento\n• Tempo de entrega\n• Status do pedido\n\nComo posso ajudar?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [
+    {
+      "name": "WELCOME"
+    }
+  ],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

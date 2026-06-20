@@ -1,0 +1,40 @@
+{
+  "id": "c30c28cd-35a0-4328-a835-2a84b66ed831",
+  "name": "Consultar_Cardapio",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "sabores_pizza",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Nosso cardápio possui:\n\n🍕 Calabresa\n🍕 Portuguesa\n🍕 Frango com Catupiry\n🍕 Quatro Queijos\n🍕 Marguerita\n🍕 Pepperoni\n🍕 Chocolate"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 1000000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "b5c167e3-b177-4383-bf87-fdcb2cb2c3e7",
+    "data": [
+      {
+        "text": "Como chego na ",
+        "userDefined": false
+      },
+      {
+        "text": "pizzaria",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "bdcb11e4-61a5-4a72-87d4-c4a9f55b1bfa",
+    "data": [
+      {
+        "text": "Qual o endereço?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "14538ecd-16d5-4fcb-be60-98a5c8a96100",
+    "data": [
+      {
+        "text": "Onde vocês ficam?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]
