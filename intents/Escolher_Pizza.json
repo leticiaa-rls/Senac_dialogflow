@@ -1,0 +1,62 @@
+{
+  "id": "5a257f91-fb92-4afb-8fa8-c1688c653a5d",
+  "name": "Escolher_Pizza",
+  "auto": true,
+  "contexts": [
+    "aguardando_sabor"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "aguardando_confirmacao",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [
+        {
+          "id": "2a6ef45b-61f7-4f67-8913-b92ecb11dbfc",
+          "name": "sabor_pizza",
+          "required": true,
+          "dataType": "@sabor_pizza",
+          "value": "$sabor_pizza",
+          "defaultValue": "",
+          "isList": false,
+          "prompts": [
+            {
+              "lang": "pt-br",
+              "value": "Desculpe, esse sabor não está disponível.\n\nEscolha uma das opções do cardápio."
+            }
+          ],
+          "promptMessages": [],
+          "noMatchPromptMessages": [],
+          "noInputPromptMessages": [],
+          "outputDialogContexts": []
+        }
+      ],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Você escolheu a pizza de $sabor_pizza.\n\nDeseja confirmar o pedido?"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 250000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

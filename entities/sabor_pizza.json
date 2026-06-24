@@ -1,0 +1,9 @@
+{
+  "id": "9cf06eb2-c0b3-4ca4-99ea-1d8b7eebc36a",
+  "name": "sabor_pizza",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

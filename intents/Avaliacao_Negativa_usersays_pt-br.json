@@ -1,0 +1,96 @@
+[
+  {
+    "id": "60354c84-ce5d-414f-a340-b9e0e8bc41bc",
+    "data": [
+      {
+        "text": "Tive ",
+        "userDefined": false
+      },
+      {
+        "text": "um",
+        "meta": "@sys.number",
+        "alias": "number",
+        "userDefined": false
+      },
+      {
+        "text": " problema",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "120e1c54-3261-4312-bd81-e1cd47de3a99",
+    "data": [
+      {
+        "text": "Estou insatisfeito",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "66303e60-8502-401f-809d-fb01e5bf3b6d",
+    "data": [
+      {
+        "text": "Atendimento ruim",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "7c27aa4f-e9e4-4fa1-b355-918b7982d75c",
+    "data": [
+      {
+        "text": "Demorou muito",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "176a15d6-27d2-4923-bd84-9a81aec8e427",
+    "data": [
+      {
+        "text": "A pizza",
+        "meta": "@sys.location",
+        "alias": "location",
+        "userDefined": false
+      },
+      {
+        "text": " chegou fria",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "b2ae3aa2-d33a-4fb6-83d2-8bf68acb0057",
+    "data": [
+      {
+        "text": "Não gostei",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "2dbeb775-2e7b-4387-8237-062d30fb8c84",
+  "name": "Despedida",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "pt-br",
+          "speech": [
+            "Obrigado pelo contato! Esperamos atendê-lo novamente em breve. 🍕",
+            "Até logo! Tenha uma ótima refeição e volte sempre à Bella Massa. 😊",
+            "Foi um prazer ajudar. Até a próxima! 🍕",
+            "Agradecemos sua preferência. Tenha uma excelente noite!"
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

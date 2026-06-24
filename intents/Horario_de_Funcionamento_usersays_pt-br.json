@@ -1,0 +1,41 @@
+[
+  {
+    "id": "d951cd85-ad8a-48cd-9341-f63fcf072165",
+    "data": [
+      {
+        "text": "Até que horas funciona?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "fb5d7ff7-c41a-46b3-b371-9e9eb017ba56",
+    "data": [
+      {
+        "text": "Qual o horário?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "fc800791-a4d8-4a18-be2c-06b52099dead",
+    "data": [
+      {
+        "text": "Vocês estão abertos?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

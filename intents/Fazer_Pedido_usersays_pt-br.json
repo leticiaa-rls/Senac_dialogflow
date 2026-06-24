@@ -1,0 +1,41 @@
+[
+  {
+    "id": "f7f235f0-a120-40a4-bb84-282085194bca",
+    "data": [
+      {
+        "text": "Gostaria de comprar uma pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "e2099b90-9948-479f-9d63-5f8e874cbc30",
+    "data": [
+      {
+        "text": "Quero fazer um pedido",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "a5f0162d-3786-4e1a-a5ca-104a87873baf",
+    "data": [
+      {
+        "text": "Quero pedir uma pizza",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]

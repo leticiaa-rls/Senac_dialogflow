@@ -1,0 +1,28 @@
+[
+  {
+    "id": "dbf74711-fc67-49d2-a4ae-7fe5efad060e",
+    "data": [
+      {
+        "text": "Pagamento em dinheiro",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  },
+  {
+    "id": "c32bd64e-dcaa-483c-8ad9-8db414b3b6e1",
+    "data": [
+      {
+        "text": "Dinheiro",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "pt-br",
+    "updated": 0
+  }
+]
