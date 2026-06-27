@@ -17,19 +17,14 @@
       ],
       "parameters": [
         {
-          "id": "2a6ef45b-61f7-4f67-8913-b92ecb11dbfc",
+          "id": "c52336bf-a349-4ceb-8ac0-e5216ccf2431",
           "name": "sabor_pizza",
-          "required": true,
+          "required": false,
           "dataType": "@sabor_pizza",
           "value": "$sabor_pizza",
           "defaultValue": "",
           "isList": false,
-          "prompts": [
-            {
-              "lang": "pt-br",
-              "value": "Desculpe, esse sabor não está disponível.\n\nEscolha uma das opções do cardápio."
-            }
-          ],
+          "prompts": [],
           "promptMessages": [],
           "noMatchPromptMessages": [],
           "noInputPromptMessages": [],
@@ -51,7 +46,7 @@
       "speech": []
     }
   ],
-  "priority": 250000,
+  "priority": 500000,
   "webhookUsed": false,
   "webhookForSlotFilling": false,
   "fallbackIntent": false,

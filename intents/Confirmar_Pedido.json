@@ -31,7 +31,7 @@
       "speech": []
     }
   ],
-  "priority": 750000,
+  "priority": 500000,
   "webhookUsed": false,
   "webhookForSlotFilling": false,
   "fallbackIntent": false,

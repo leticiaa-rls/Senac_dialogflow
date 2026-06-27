@@ -10,7 +10,7 @@
       "affectedContexts": [],
       "parameters": [
         {
-          "id": "b1610395-8fa1-4581-99b2-90993a2f70d8",
+          "id": "b83c7e2b-a881-49a1-bb85-352b0157afcf",
           "name": "color",
           "required": false,
           "dataType": "@sys.color",
@@ -24,7 +24,7 @@
           "outputDialogContexts": []
         },
         {
-          "id": "725cfae4-ae3e-4466-ab01-98797fd37202",
+          "id": "c02b30d6-7c9d-49e5-84dd-f6bbf92dc741",
           "name": "date-time",
           "required": false,
           "dataType": "@sys.date-time",
@@ -53,7 +53,7 @@
       "speech": []
     }
   ],
-  "priority": 500000,
+  "priority": 1000000,
   "webhookUsed": false,
   "webhookForSlotFilling": false,
   "fallbackIntent": false,
